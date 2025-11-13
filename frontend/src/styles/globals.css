@@ -1,0 +1,10 @@
+body {
+  font-family: Inter, Arial, sans-serif;
+  background-color: #fafafa;
+  margin: 0;
+  color: #222;
+}
+
+input {
+  border-radius: 6px;
+}
